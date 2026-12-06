@@ -7,3 +7,4 @@ whitenoise
 gunicorn
 PyMySQL
 cryptography
+django-tidb
